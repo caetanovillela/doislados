@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 4,
-  "noticias": 9,
+  "veiculos": 5,
+  "noticias": 10,
   "manchetes": [
+    {
+      "veiculo": "Estadão",
+      "titulo": "Número 2 da Fazenda vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+      "url": "https://www.estadao.com.br/economia/numero-2-da-fazenda-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
+      "data": "2026-11-28T14:46+00:00"
+    },
     {
       "veiculo": "Folha de S.Paulo",
       "titulo": "Após 'efeito Trabuco', Lula inicia recalibragem do discurso do ajuste fiscal",
@@ -22,13 +28,7 @@ window.EM_ALTA_AUTO = {
       "titulo": "Meirelles defende que Trabuco anuncie medidas de ajuste fiscal logo no início da gestão",
       "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/27/meirelles-defende-que-trabuco-anuncie-ajuste-fiscal-no-inicio-da-gestao-e-enfrente-eventual-resistencia-de-aliados.ghtml",
       "data": "2026-11-27T20:55+00:00"
-    },
-    {
-      "veiculo": "Agência Senado",
-      "titulo": "Emendas à LDO de 2027 tentam proteger programas e mudar a meta fiscal",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/27/emendas-a-ldo-de-2027-tentam-proteger-programas-e-mudar-a-meta-fiscal",
-      "data": "2026-11-27T18:06+00:00"
     }
   ],
-  "atualizado": "2026-11-28T13:18+00:00"
+  "atualizado": "2026-11-28T21:05+00:00"
 };
