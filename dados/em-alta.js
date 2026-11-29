@@ -3,19 +3,19 @@
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
   "veiculos": 5,
-  "noticias": 10,
+  "noticias": 11,
   "manchetes": [
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml",
+      "data": "2026-11-29T02:00+00:00"
+    },
     {
       "veiculo": "Estadão",
       "titulo": "Número 2 da Fazenda vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
       "url": "https://www.estadao.com.br/economia/numero-2-da-fazenda-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
       "data": "2026-11-28T14:46+00:00"
-    },
-    {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Após 'efeito Trabuco', Lula inicia recalibragem do discurso do ajuste fiscal",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/11/apos-efeito-trabuco-lula-inicia-recalibragem-do-discurso-do-ajuste-fiscal.shtml",
-      "data": "2026-11-27T23:40+00:00"
     },
     {
       "veiculo": "BBC News Brasil",
@@ -30,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-11-27T20:55+00:00"
     }
   ],
-  "atualizado": "2026-11-28T21:05+00:00"
+  "atualizado": "2026-11-29T02:19+00:00"
 };
