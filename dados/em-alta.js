@@ -1,34 +1,34 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "redes-sociais",
-  "veiculos": 5,
-  "noticias": 14,
+  "tema": "acordo-mercosul-ue",
+  "veiculos": 6,
+  "noticias": 18,
   "manchetes": [
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "PL das big techs avança, mas votação no Senado neste ano é incerta",
-      "url": "https://www.cnnbrasil.com.br/politica/pl-das-big-techs-avanca-mas-votacao-no-senado-neste-ano-e-incerta/",
-      "data": "2026-12-04T08:00+00:00"
+      "veiculo": "g1",
+      "titulo": "Em fala mais dura de reuniões do Mercosul, Lula manda recado a Milei e diz que Brasil não aceitará burla a regras do bloco",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/em-fala-mais-dura-de-reunioes-do-mercosul-lula-manda-recado-a-milei-e-diz-que-brasil-nao-aceitara-burla-a-regras-do-bloco.ghtml",
+      "data": "2026-12-04T19:27+00:00"
     },
     {
-      "veiculo": "g1",
-      "titulo": "Câmara aprova regulamentação econômica das big techs sem moderação de conteúdo",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml",
-      "data": "2026-12-03T23:00+00:00"
+      "veiculo": "Metrópoles",
+      "titulo": "Presidente do Paraguai defende integração regional na cúpula do Mercosul",
+      "url": "https://www.metropoles.com/mundo/presidente-do-paraguai-defende-integracao-regional-na-cupula-do-mercosul",
+      "data": "2026-12-04T19:00+00:00"
+    },
+    {
+      "veiculo": "Poder360",
+      "titulo": "Lula e Milei se evitam durante foto oficial do Mercosul",
+      "url": "https://www.poder360.com.br/poder-internacional/lula-e-milei-se-evitam-durante-foto-oficial-do-mercosul/",
+      "data": "2026-12-04T18:54+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "PL das big techs pode servir de modelo para outros países, dizem especialistas",
-      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pl-das-big-techs-pode-servir-de-modelo-para-outros-paises-dizem-especialistas.shtml",
-      "data": "2026-12-03T22:02+00:00"
-    },
-    {
-      "veiculo": "Agência Câmara",
-      "titulo": "Projeto que regula big techs divide deputados em temas como concorrência e censura",
-      "url": "https://www.camara.leg.br/noticias/1325880-projeto-que-regula-big-techs-divide-deputados-em-temas-como-concorrencia-e-censura",
-      "data": "2026-12-03T21:49+00:00"
+      "titulo": "Europa difama carne do Mercosul para mascarar sua baixa competitividade, diz Lula",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml",
+      "data": "2026-12-04T18:39+00:00"
     }
   ],
-  "atualizado": "2026-12-04T10:22+00:00"
+  "atualizado": "2026-12-04T19:18+00:00"
 };
