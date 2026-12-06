@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 5,
-  "noticias": 7,
+  "veiculos": 4,
+  "noticias": 5,
   "manchetes": [
     {
-      "veiculo": "Metrópoles",
-      "titulo": "Camilo Santana será o relator da PEC do ajuste fiscal no Senado",
-      "url": "https://www.metropoles.com/brasil/camilo-santana-sera-o-relator-da-pec-do-ajuste-fiscal-no-senado",
-      "data": "2026-12-06T00:49+00:00"
-    },
-    {
-      "veiculo": "CNN Brasil",
-      "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
-      "data": "2026-12-05T19:45+00:00"
+      "veiculo": "Estadão",
+      "titulo": "Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão",
+      "url": "https://www.estadao.com.br/economia/o-que-trabuco-defendeu-em-6-anos-coluna-estadao/",
+      "data": "2026-12-06T08:30+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml",
-      "data": "2026-12-05T19:41+00:00"
+      "titulo": "PEC do ajuste vai prever expansão real de gastos abaixo de 2% se dívida pública subir",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-vai-prever-expansao-real-de-gastos-abaixo-de-2-se-divida-publica-subir.shtml",
+      "data": "2026-12-06T02:00+00:00"
     },
     {
-      "veiculo": "Estadão",
-      "titulo": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado; Jaques Wagner vai apresentar texto",
-      "url": "https://www.estadao.com.br/economia/camilo-santana-vai-relatar-pec-de-ajuste-fiscal-no-senado-jaques-wagner-vai-apresentar-texto/",
-      "data": "2026-12-04T21:45+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
+      "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
+      "data": "2026-12-06T01:24+00:00"
+    },
+    {
+      "veiculo": "g1",
+      "titulo": "Ajustes finais atrasam envio da segunda etapa do ajuste fiscal ao Congresso e desagradam o mercado",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/ajustes-finais-atrasam-envio-da-segunda-etapa-do-ajuste-fiscal-ao-congresso-e-desagradam-o-mercado.ghtml",
+      "data": "2026-12-04T17:43+00:00"
     }
   ],
-  "atualizado": "2026-12-06T01:47+00:00"
+  "atualizado": "2026-12-06T10:36+00:00"
 };
