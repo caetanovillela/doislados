@@ -3,19 +3,19 @@
 window.EM_ALTA_AUTO = {
   "tema": "acordo-mercosul-ue",
   "veiculos": 3,
-  "noticias": 8,
+  "noticias": 5,
   "manchetes": [
     {
-      "veiculo": "g1",
-      "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
-      "data": "2026-12-06T18:37+00:00"
+      "veiculo": "Estadão",
+      "titulo": "Argentina perde mais que o Brasil se Lula cumprir ultimato ao Mercosul",
+      "url": "https://www.estadao.com.br/politica/diogo-schelp/argentina-perde-mais-que-o-brasil-se-lula-cumprir-ultimato-ao-mercosul/",
+      "data": "2026-12-06T23:00+00:00"
     },
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "Em live, Lula critica “lambe-botas” do Mercosul aos EUA",
-      "url": "https://www.cnnbrasil.com.br/politica/em-live-lula-critica-lambe-botas-do-mercosul-aos-eua/",
-      "data": "2026-12-06T16:35+00:00"
+      "veiculo": "g1",
+      "titulo": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
+      "data": "2026-12-06T22:17+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
@@ -24,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-06T02:00+00:00"
     }
   ],
-  "atualizado": "2026-12-06T19:24+00:00"
+  "atualizado": "2026-12-07T01:56+00:00"
 };
