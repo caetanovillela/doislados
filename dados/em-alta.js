@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 8,
-  "noticias": 29,
+  "veiculos": 5,
+  "noticias": 26,
   "manchetes": [
     {
-      "veiculo": "g1",
-      "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml",
-      "data": "2026-12-09T01:42+00:00"
-    },
-    {
       "veiculo": "CNN Brasil",
-      "titulo": "Todos Pela Educação critica uso de verba do Fundeb em PEC do ajuste fiscal",
-      "url": "https://www.cnnbrasil.com.br/politica/todos-pela-educacao-critica-uso-de-verba-do-fundeb-em-pec-do-ajuste-fiscal/",
-      "data": "2026-12-09T00:27+00:00"
+      "titulo": "A real ameaça do ajuste fiscal sobre os investimentos em infraestrutura",
+      "url": "https://www.cnnbrasil.com.br/infra/a-real-ameaca-do-ajuste-fiscal-sobre-os-investimentos-em-infraestrutura/",
+      "data": "2026-12-09T12:33+00:00"
     },
     {
-      "veiculo": "Poder360",
-      "titulo": "Secretários de Educação contestam mudanças no Fundeb no ajuste fiscal",
-      "url": "https://www.poder360.com.br/poder-educacao/secretarios-de-educacao-contestam-mudancas-no-fundeb-no-ajuste-fiscal/",
-      "data": "2026-12-09T00:17+00:00"
+      "veiculo": "g1",
+      "titulo": "Na mira do ajuste fiscal, emendas já somam R$ 40,2 bilhões até novembro; veja quem indicou as maiores e para onde foi o dinheiro",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/09/emendas-parlamentares-2026-ajuste-fiscal.ghtml",
+      "data": "2026-12-09T06:02+00:00"
+    },
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "A frase que faltava entrou na PEC do ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/a-frase-que-faltava-entrou-na-pec-do-ajuste-fiscal.shtml",
+      "data": "2026-12-09T02:03+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "Ajuste fiscal: ‘Não aceitaremos taxação, faremos todo barulho necessário’, diz líder da bancada agro",
-      "url": "https://www.estadao.com.br/economia/agronegocios/nao-aceitaremos-taxacao-faremos-todo-o-barulho-necessario-diz-lider-da-bancada-do-agro/",
-      "data": "2026-12-09T00:00+00:00"
+      "titulo": "Dívida pública global bate novo recorde, com gastos em IA e defesa",
+      "url": "https://www.estadao.com.br/economia/divida-publica-global-bate-novo-recorde-com-gastos-em-ia-e-defesa/",
+      "data": "2026-12-09T00:39+00:00"
     }
   ],
-  "atualizado": "2026-12-09T00:51+00:00"
+  "atualizado": "2026-12-09T12:57+00:00"
 };
