@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 8,
-  "noticias": 38,
+  "veiculos": 6,
+  "noticias": 46,
   "manchetes": [
     {
+      "veiculo": "CNN Brasil",
+      "titulo": "Câmara deve finalizar votação da PEC do ajuste fiscal nesta sexta (11)",
+      "url": "https://www.cnnbrasil.com.br/politica/camara-deve-finalizar-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-11/",
+      "data": "2026-12-11T06:45+00:00"
+    },
+    {
       "veiculo": "g1",
-      "titulo": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
+      "titulo": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
       "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "data": "2026-12-10T20:14+00:00"
-    },
-    {
-      "veiculo": "Poder360",
-      "titulo": "PEC do ajuste fiscal aprovada no Senado tem fundo para infraestrutura",
-      "url": "https://www.poder360.com.br/poder-congresso/pec-do-ajuste-fiscal-aprovada-inclui-fundo-para-infraestrutura/",
-      "data": "2026-12-10T19:34+00:00"
-    },
-    {
-      "veiculo": "Agência Brasil",
-      "titulo": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
-      "data": "2026-12-10T18:07+00:00"
+      "data": "2026-12-11T06:17+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-preve-que-inss-pode-deixar-de-pagar-atrasados-mesmo-apos-determinacao-da-justica-entenda.shtml",
-      "data": "2026-12-10T17:54+00:00"
+      "titulo": "Veja como votou cada deputado no texto-base da PEC de ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
+      "data": "2026-12-11T04:00+00:00"
+    },
+    {
+      "veiculo": "Agência Câmara",
+      "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
+      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao",
+      "data": "2026-12-11T03:29+00:00"
     }
   ],
-  "atualizado": "2026-12-10T19:55+00:00"
+  "atualizado": "2026-12-11T10:26+00:00"
 };
