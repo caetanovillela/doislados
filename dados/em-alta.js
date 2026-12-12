@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 6,
-  "noticias": 46,
+  "veiculos": 7,
+  "noticias": 47,
   "manchetes": [
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "Câmara deve finalizar votação da PEC do ajuste fiscal nesta sexta (11)",
-      "url": "https://www.cnnbrasil.com.br/politica/camara-deve-finalizar-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-11/",
-      "data": "2026-12-11T06:45+00:00"
-    },
-    {
       "veiculo": "g1",
-      "titulo": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
-      "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "data": "2026-12-11T06:17+00:00"
+      "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+      "data": "2026-12-12T03:03+00:00"
     },
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Veja como votou cada deputado no texto-base da PEC de ajuste fiscal",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
-      "data": "2026-12-11T04:00+00:00"
+      "veiculo": "Agência Brasil",
+      "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+      "data": "2026-12-11T23:08+00:00"
+    },
+    {
+      "veiculo": "Estadão",
+      "titulo": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
+      "url": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/",
+      "data": "2026-12-11T22:58+00:00"
     },
     {
       "veiculo": "Agência Câmara",
-      "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
-      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao",
-      "data": "2026-12-11T03:29+00:00"
+      "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+      "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+      "data": "2026-12-11T22:02+00:00"
     }
   ],
-  "atualizado": "2026-12-11T10:26+00:00"
+  "atualizado": "2026-12-12T04:21+00:00"
 };
