@@ -3,32 +3,32 @@
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
   "veiculos": 6,
-  "noticias": 34,
+  "noticias": 25,
   "manchetes": [
     {
-      "veiculo": "Agência Brasil",
-      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-      "data": "2026-12-12T16:06+00:00"
+      "veiculo": "g1",
+      "titulo": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
+      "data": "2026-12-13T06:00+00:00"
     },
     {
-      "veiculo": "g1",
-      "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-      "data": "2026-12-12T03:03+00:00"
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml",
+      "data": "2026-12-12T23:30+00:00"
+    },
+    {
+      "veiculo": "CNN Brasil",
+      "titulo": "“O ponto central é o gatilho”: Especialista avalia impacto do ajuste fiscal",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/o-ponto-central-e-o-gatilho-especialista-avalia-impacto-do-ajuste-fiscal/",
+      "data": "2026-12-12T20:01+00:00"
     },
     {
       "veiculo": "Estadão",
       "titulo": "Alcolumbre classifica Senado como instituição científica e retira gastos da Casa do arcabouço fiscal",
       "url": "https://www.estadao.com.br/economia/alcolumbre-classifica-senado-como-instituicao-cientifica-e-retira-gastos-da-casa-do-arcabouco-fiscal/",
       "data": "2026-12-11T22:58+00:00"
-    },
-    {
-      "veiculo": "Agência Câmara",
-      "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
-      "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
-      "data": "2026-12-11T22:02+00:00"
     }
   ],
-  "atualizado": "2026-12-12T19:54+00:00"
+  "atualizado": "2026-12-13T08:44+00:00"
 };
