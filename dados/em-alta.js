@@ -1,34 +1,34 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "escala-6x1",
-  "veiculos": 5,
-  "noticias": 8,
+  "tema": "ajuste-fiscal",
+  "veiculos": 6,
+  "noticias": 11,
   "manchetes": [
     {
-      "veiculo": "Metrópoles",
-      "titulo": "Nº 2 do MTE vê respaldo em voto de Dino e prevê unanimidade no STF pela 5x2",
-      "url": "https://www.metropoles.com/brasil/no-2-do-mte-ve-respaldo-em-voto-de-dino-e-preve-unanimidade-no-stf-pela-5x2",
-      "data": "2026-12-14T01:01+00:00"
-    },
-    {
-      "veiculo": "g1",
-      "titulo": "Dino antecipa voto e propõe manter início da escala 5x2 no dia 16, com jornada de 8 horas e 24 minutos durante transição",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
-      "data": "2026-12-13T23:50+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Prisma Fiscal: Mercado prevê déficit primário de R$ 52,79 bilhões em 2026",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/",
+      "data": "2026-12-14T14:51+00:00"
     },
     {
       "veiculo": "Poder360",
-      "titulo": "Dino antecipa voto pela manutenção da 5 X 2 a partir do dia 16",
-      "url": "https://www.poder360.com.br/poder-justica/dino-antecipa-voto-pela-manutencao-da-5-x-2-a-partir-do-dia-16/",
-      "data": "2026-12-13T21:43+00:00"
+      "titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
+      "url": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
+      "data": "2026-12-14T14:34+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "Dino antecipa voto e propõe manter início da 5x2 no dia 16, com jornada de 8h24 durante transição",
-      "url": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-      "data": "2026-12-13T21:16+00:00"
+      "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
+      "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
+      "data": "2026-12-14T14:26+00:00"
+    },
+    {
+      "veiculo": "Agência Senado",
+      "titulo": "Áudio: Promulgada emenda à Constituição do ajuste fiscal",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/promulgada-emenda-a-constituicao-do-ajuste-fiscal",
+      "data": "2026-12-14T11:26+00:00"
     }
   ],
-  "atualizado": "2026-12-14T01:09+00:00"
+  "atualizado": "2026-12-14T15:52+00:00"
 };
