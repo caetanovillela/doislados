@@ -1,34 +1,34 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "ajuste-fiscal",
-  "veiculos": 6,
-  "noticias": 11,
+  "tema": "escala-6x1",
+  "veiculos": 4,
+  "noticias": 12,
   "manchetes": [
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "Prisma Fiscal: Mercado prevê déficit primário de R$ 52,79 bilhões em 2026",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/",
-      "data": "2026-12-14T14:51+00:00"
+      "veiculo": "Poder360",
+      "titulo": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
+      "url": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/",
+      "data": "2026-12-15T11:58+00:00"
     },
     {
-      "veiculo": "Poder360",
-      "titulo": "Mercado reduz projeção de deficit primário para R$ 52,8 bi em 2026",
-      "url": "https://www.poder360.com.br/poder-economia/mercado-reduz-projecao-de-deficit-primario-para-r-528-bi-em-2026/",
-      "data": "2026-12-14T14:34+00:00"
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Trabalhadores do comércio mudam rotina para se ajustar à nova jornada na escala 5x2",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-do-comercio-mudam-rotina-para-se-ajustar-a-nova-jornada-na-escala-5x2.shtml",
+      "data": "2026-12-15T11:22+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "Orçamento 2027: Congresso calcula ganho de R$ 15 bilhões em receitas com projeto de ajuste fiscal",
-      "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-calcula-ganho-de-r-15-bilhoes-em-receitas-com-projeto-de-ajuste-fiscal/",
-      "data": "2026-12-14T14:26+00:00"
+      "titulo": "Duas folgas, novos horários e dificuldade para contratar: a estreia da escala 5x2 no varejo",
+      "url": "https://www.estadao.com.br/economia/escala-5x2-estreia-empresas-de-varejo/",
+      "data": "2026-12-15T08:30+00:00"
     },
     {
-      "veiculo": "Agência Senado",
-      "titulo": "Áudio: Promulgada emenda à Constituição do ajuste fiscal",
-      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/promulgada-emenda-a-constituicao-do-ajuste-fiscal",
-      "data": "2026-12-14T11:26+00:00"
+      "veiculo": "g1",
+      "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 5x0 por início na quarta",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+      "data": "2026-12-15T06:00+00:00"
     }
   ],
-  "atualizado": "2026-12-14T15:52+00:00"
+  "atualizado": "2026-12-15T12:50+00:00"
 };
