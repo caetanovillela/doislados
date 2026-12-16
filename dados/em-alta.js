@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "escala-6x1",
-  "veiculos": 4,
-  "noticias": 12,
+  "veiculos": 5,
+  "noticias": 19,
   "manchetes": [
     {
-      "veiculo": "Poder360",
-      "titulo": "STF tem 5 votos a 0 para manter fim da 6 X 1 na 4ª",
-      "url": "https://www.poder360.com.br/poder-justica/stf-tem-5-votos-a-0-para-manter-fim-da-6-x-1-na-4a/",
-      "data": "2026-12-15T11:58+00:00"
+      "veiculo": "g1",
+      "titulo": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+      "data": "2026-12-16T06:00+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Trabalhadores do comércio mudam rotina para se ajustar à nova jornada na escala 5x2",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-do-comercio-mudam-rotina-para-se-ajustar-a-nova-jornada-na-escala-5x2.shtml",
-      "data": "2026-12-15T11:22+00:00"
+      "titulo": "Escala 5x2 começa a valer nesta quarta-feira (16); veja o que muda para trabalhadores e empregadores",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-para-trabalhadores-e-empregadores-com-o-fim-da-escala-6x1.shtml",
+      "data": "2026-12-16T02:11+00:00"
+    },
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+      "data": "2026-12-16T00:55+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "Duas folgas, novos horários e dificuldade para contratar: a estreia da escala 5x2 no varejo",
-      "url": "https://www.estadao.com.br/economia/escala-5x2-estreia-empresas-de-varejo/",
-      "data": "2026-12-15T08:30+00:00"
-    },
-    {
-      "veiculo": "g1",
-      "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 5x0 por início na quarta",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-      "data": "2026-12-15T06:00+00:00"
+      "titulo": "Escala 5x2 começa no Brasil com desafios jurídicos, falta de mão de obra e aumento de custos",
+      "url": "https://www.estadao.com.br/economia/escala-5x2-comeca-no-brasil-com-desafios-juridicos-falta-de-mao-de-obra-e-aumento-de-custos/",
+      "data": "2026-12-15T23:00+00:00"
     }
   ],
-  "atualizado": "2026-12-15T12:50+00:00"
+  "atualizado": "2026-12-16T06:40+00:00"
 };
