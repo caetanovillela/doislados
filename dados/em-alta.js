@@ -2,9 +2,21 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "escala-6x1",
-  "veiculos": 6,
-  "noticias": 35,
+  "veiculos": 4,
+  "noticias": 27,
   "manchetes": [
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Custo do ônibus vai subir R$ 1 bilhão com escala 5x2, e tarifa em São Paulo deve ter reajuste, diz Nunes",
+      "url": "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/custo-do-onibus-vai-subir-r-1-bilhao-com-escala-5x2-e-tarifa-em-sao-paulo-deve-ter-reajuste-diz-nunes.shtml",
+      "data": "2026-12-16T22:19+00:00"
+    },
+    {
+      "veiculo": "Estadão",
+      "titulo": "Escala 5x2 chega ao varejo às vésperas do Natal e obriga redes a automatizar lojas e reduzir horário",
+      "url": "https://www.estadao.com.br/economia/escala-5x2-chega-ao-varejo-as-vesperas-do-natal-e-obriga-redes-a-automatizar-lojas-e-reduzir-horario/",
+      "data": "2026-12-16T21:00+00:00"
+    },
     {
       "veiculo": "g1",
       "titulo": "Fim da escala 6x1: ministro do Trabalho diz que seria 'mesquinharia' empresa reduzir vale alimentação ou refeição",
@@ -12,23 +24,11 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-16T17:06+00:00"
     },
     {
-      "veiculo": "Estadão",
-      "titulo": "‘Pequenas e médias empresas ficaram desassistidas’, diz advogado sobre escala de trabalho 5x2",
-      "url": "https://www.estadao.com.br/economia/pequenas-medias-empresas-desassistidas-escala-5x2/",
-      "data": "2026-12-16T16:38+00:00"
-    },
-    {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Indústria é setor que mais vai precisar se adequar ao fim da escala 6x1, segundo Ministério do Trabalho",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/industria-e-setor-que-mais-vai-precisar-se-adequar-ao-fim-da-escala-6x1-segundo-ministerio-do-trabalho.shtml",
-      "data": "2026-12-16T15:44+00:00"
-    },
-    {
-      "veiculo": "CNN Brasil",
-      "titulo": "Redução da jornada deve gerar desemprego e rotatividade, diz economista",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reducao-da-jornada-deve-gerar-desemprego-e-rotatividade-diz-economista/",
-      "data": "2026-12-16T14:27+00:00"
+      "veiculo": "BBC News Brasil",
+      "titulo": "Fim da escala 6x1: o que muda com a maior transformação da jornada em 40 anos",
+      "url": "https://www.bbc.com/portuguese/articles/cmy97rn58d5yo?at_medium=RSS&at_campaign=rss",
+      "data": "2026-12-16T08:43+00:00"
     }
   ],
-  "atualizado": "2026-12-16T18:08+00:00"
+  "atualizado": "2026-12-17T00:22+00:00"
 };
