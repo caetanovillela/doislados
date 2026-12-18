@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 2,
-  "noticias": 6,
+  "veiculos": 3,
+  "noticias": 7,
   "manchetes": [
+    {
+      "veiculo": "CNN Brasil",
+      "titulo": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/",
+      "data": "2026-12-18T02:44+00:00"
+    },
     {
       "veiculo": "Estadão",
       "titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
@@ -18,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-16T22:00+00:00"
     }
   ],
-  "atualizado": "2026-12-18T02:30+00:00"
+  "atualizado": "2026-12-18T09:52+00:00"
 };
