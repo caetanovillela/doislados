@@ -3,13 +3,13 @@
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
   "veiculos": 3,
-  "noticias": 7,
+  "noticias": 3,
   "manchetes": [
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "LDO 2027 incorpora gatilhos de corte de gastos e prevê alta da dívida",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ldo-2027-incorpora-gatilhos-de-corte-de-gastos-e-preve-alta-da-divida/",
-      "data": "2026-12-18T02:44+00:00"
+      "veiculo": "g1",
+      "titulo": "Congresso joga contra o mesmo ajuste fiscal que aprovou",
+      "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml",
+      "data": "2026-12-18T16:02+00:00"
     },
     {
       "veiculo": "Estadão",
@@ -24,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-16T22:00+00:00"
     }
   ],
-  "atualizado": "2026-12-18T09:52+00:00"
+  "atualizado": "2026-12-18T16:23+00:00"
 };
