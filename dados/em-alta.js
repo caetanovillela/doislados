@@ -3,13 +3,13 @@
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
   "veiculos": 4,
-  "noticias": 5,
+  "noticias": 6,
   "manchetes": [
     {
       "veiculo": "CNN Brasil",
-      "titulo": "Análise WW: Lula só vai definir ministérios no que resta de 2026, e ajuste fiscal extrapola para o ano que vem",
-      "url": "https://www.cnnbrasil.com.br/politica/analise-ww-arko-advice-lula-2027/",
-      "data": "2026-12-19T06:00+00:00"
+      "titulo": "Governo desperdiça capital político sem avançar no ajuste fiscal, diz especialista",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-desperdica-capital-politico-sem-avancar-no-ajuste-fiscal-diz-especialista/",
+      "data": "2026-12-19T08:07+00:00"
     },
     {
       "veiculo": "Estadão",
@@ -30,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-18T20:57+00:00"
     }
   ],
-  "atualizado": "2026-12-19T06:31+00:00"
+  "atualizado": "2026-12-19T13:24+00:00"
 };
