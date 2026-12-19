@@ -1,34 +1,34 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "reforma-tributaria",
+  "tema": "ajuste-fiscal",
   "veiculos": 4,
-  "noticias": 7,
+  "noticias": 5,
   "manchetes": [
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Receita Federal limita uso de outros tributos para compensar CBS",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
-      "data": "2026-12-18T22:31+00:00"
-    },
-    {
-      "veiculo": "Agência Brasil",
-      "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-      "data": "2026-12-18T21:42+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Análise WW: Lula só vai definir ministérios no que resta de 2026, e ajuste fiscal extrapola para o ano que vem",
+      "url": "https://www.cnnbrasil.com.br/politica/analise-ww-arko-advice-lula-2027/",
+      "data": "2026-12-19T06:00+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "STF mantém início da reforma tributária em 1º de janeiro por 7 a 3",
-      "url": "https://www.estadao.com.br/economia/stf-mantem-inicio-da-reforma-tributaria-em-1-de-janeiro-por-7-a-3/",
-      "data": "2026-12-18T20:24+00:00"
+      "titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
+      "url": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
+      "data": "2026-12-19T00:42+00:00"
+    },
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Dívida pública maior faz os juros subirem? Veja vídeo",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/econometria-facil/2026/12/divida-publica-maior-faz-os-juros-subirem-veja-video.shtml",
+      "data": "2026-12-18T21:30+00:00"
     },
     {
       "veiculo": "g1",
-      "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml",
-      "data": "2026-12-17T07:17+00:00"
+      "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+      "data": "2026-12-18T20:57+00:00"
     }
   ],
-  "atualizado": "2026-12-19T00:43+00:00"
+  "atualizado": "2026-12-19T06:31+00:00"
 };
