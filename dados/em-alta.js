@@ -1,34 +1,34 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "ajuste-fiscal",
-  "veiculos": 4,
-  "noticias": 6,
+  "tema": "reforma-tributaria",
+  "veiculos": 6,
+  "noticias": 13,
   "manchetes": [
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Debate deve comparar os riscos que Brasil correrá com e sem o ajuste fiscal",
-      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/debate-deve-comparar-os-riscos-que-brasil-correra-com-e-sem-o-ajuste-fiscal.shtml",
-      "data": "2026-12-19T15:11+00:00"
+      "veiculo": "g1",
+      "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+      "data": "2026-12-19T22:44+00:00"
     },
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "PoderData: 66% apoiam corte de gastos para equilibrar contas públicas; 22% são contra",
-      "url": "https://www.cnnbrasil.com.br/politica/poderdata-66-apoiam-corte-de-gastos-para-equilibrar-contas-publicas-22-sao-contra/",
-      "data": "2026-12-19T13:12+00:00"
+      "veiculo": "Agência Brasil",
+      "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+      "data": "2026-12-19T21:20+00:00"
     },
     {
       "veiculo": "Estadão",
-      "titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
-      "url": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
-      "data": "2026-12-19T00:42+00:00"
+      "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+      "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+      "data": "2026-12-19T21:12+00:00"
     },
     {
-      "veiculo": "g1",
-      "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
-      "data": "2026-12-18T20:57+00:00"
+      "veiculo": "Metrópoles",
+      "titulo": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
+      "url": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria",
+      "data": "2026-12-19T20:44+00:00"
     }
   ],
-  "atualizado": "2026-12-19T18:37+00:00"
+  "atualizado": "2026-12-19T22:21+00:00"
 };
