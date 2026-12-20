@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
-  "veiculos": 6,
-  "noticias": 13,
+  "veiculos": 5,
+  "noticias": 12,
   "manchetes": [
+    {
+      "veiculo": "CNN Brasil",
+      "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+      "data": "2026-12-19T23:51+00:00"
+    },
     {
       "veiculo": "g1",
       "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
@@ -22,13 +28,7 @@ window.EM_ALTA_AUTO = {
       "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
       "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
       "data": "2026-12-19T21:12+00:00"
-    },
-    {
-      "veiculo": "Metrópoles",
-      "titulo": "Setores apoiam pedido do governo para adiar início da Reforma Tributária",
-      "url": "https://www.metropoles.com/brasil/setores-apoiam-pedido-do-governo-para-adiar-inicio-da-reforma-tributaria",
-      "data": "2026-12-19T20:44+00:00"
     }
   ],
-  "atualizado": "2026-12-19T22:21+00:00"
+  "atualizado": "2026-12-20T01:14+00:00"
 };
