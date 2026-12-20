@@ -3,8 +3,20 @@
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
   "veiculos": 5,
-  "noticias": 12,
+  "noticias": 15,
   "manchetes": [
+    {
+      "veiculo": "g1",
+      "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+      "data": "2026-12-20T06:00+00:00"
+    },
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+      "data": "2026-12-20T02:27+00:00"
+    },
     {
       "veiculo": "CNN Brasil",
       "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
@@ -12,23 +24,11 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-19T23:51+00:00"
     },
     {
-      "veiculo": "g1",
-      "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
-      "data": "2026-12-19T22:44+00:00"
-    },
-    {
       "veiculo": "Agência Brasil",
       "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
       "data": "2026-12-19T21:20+00:00"
-    },
-    {
-      "veiculo": "Estadão",
-      "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
-      "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
-      "data": "2026-12-19T21:12+00:00"
     }
   ],
-  "atualizado": "2026-12-20T01:14+00:00"
+  "atualizado": "2026-12-20T06:39+00:00"
 };
