@@ -3,8 +3,14 @@
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
   "veiculos": 4,
-  "noticias": 11,
+  "noticias": 13,
   "manchetes": [
+    {
+      "veiculo": "Estadão",
+      "titulo": "MEI e Simples Nacional: vai ficar mais caro empreender com a reforma tributária?",
+      "url": "https://www.estadao.com.br/economia/mei-e-simples-nacional-vai-ficar-mais-caro-empreender-com-a-reforma-tributaria/",
+      "data": "2026-12-21T08:30+00:00"
+    },
     {
       "veiculo": "Folha de S.Paulo",
       "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
@@ -18,17 +24,11 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-20T22:12+00:00"
     },
     {
-      "veiculo": "Estadão",
-      "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
-      "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
-      "data": "2026-12-20T17:28+00:00"
-    },
-    {
       "veiculo": "g1",
       "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
       "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
       "data": "2026-12-20T06:00+00:00"
     }
   ],
-  "atualizado": "2026-12-21T02:22+00:00"
+  "atualizado": "2026-12-21T09:20+00:00"
 };
