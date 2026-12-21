@@ -7,15 +7,15 @@ window.EM_ALTA_AUTO = {
   "manchetes": [
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
-      "data": "2026-12-20T22:17+00:00"
+      "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
+      "data": "2026-12-21T02:00+00:00"
     },
     {
-      "veiculo": "Poder360",
-      "titulo": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
-      "url": "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/",
-      "data": "2026-12-20T19:36+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+      "url": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+      "data": "2026-12-20T22:12+00:00"
     },
     {
       "veiculo": "Estadão",
@@ -30,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-20T06:00+00:00"
     }
   ],
-  "atualizado": "2026-12-20T22:35+00:00"
+  "atualizado": "2026-12-21T02:22+00:00"
 };
