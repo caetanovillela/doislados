@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
-  "veiculos": 4,
-  "noticias": 13,
+  "veiculos": 5,
+  "noticias": 20,
   "manchetes": [
     {
+      "veiculo": "g1",
+      "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "data": "2026-12-21T20:00+00:00"
+    },
+    {
       "veiculo": "Estadão",
-      "titulo": "MEI e Simples Nacional: vai ficar mais caro empreender com a reforma tributária?",
-      "url": "https://www.estadao.com.br/economia/mei-e-simples-nacional-vai-ficar-mais-caro-empreender-com-a-reforma-tributaria/",
-      "data": "2026-12-21T08:30+00:00"
+      "titulo": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
+      "url": "https://www.estadao.com.br/economia/toffoli-homologa-acordo-que-adia-reforma-tributaria/",
+      "data": "2026-12-21T17:46+00:00"
+    },
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "data": "2026-12-21T17:46+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
-      "data": "2026-12-21T02:00+00:00"
-    },
-    {
-      "veiculo": "CNN Brasil",
-      "titulo": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
-      "url": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
-      "data": "2026-12-20T22:12+00:00"
-    },
-    {
-      "veiculo": "g1",
-      "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
-      "data": "2026-12-20T06:00+00:00"
+      "titulo": "O que o adiamento da reforma tributária revelou",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml",
+      "data": "2026-12-21T17:29+00:00"
     }
   ],
-  "atualizado": "2026-12-21T09:20+00:00"
+  "atualizado": "2026-12-21T19:15+00:00"
 };
