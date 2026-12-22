@@ -2,33 +2,33 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
-  "veiculos": 5,
-  "noticias": 20,
+  "veiculos": 6,
+  "noticias": 19,
   "manchetes": [
     {
-      "veiculo": "g1",
-      "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
-      "data": "2026-12-21T20:00+00:00"
-    },
-    {
-      "veiculo": "Estadão",
-      "titulo": "Toffoli homologa acordo que adia reforma tributária para 1º de março de 2027",
-      "url": "https://www.estadao.com.br/economia/toffoli-homologa-acordo-que-adia-reforma-tributaria/",
-      "data": "2026-12-21T17:46+00:00"
+      "veiculo": "Poder360",
+      "titulo": "Flávio Dino leva caso da reforma tributária ao plenário físico do STF",
+      "url": "https://www.poder360.com.br/poder-justica/flavio-dino-leva-caso-da-reforma-tributaria-ao-plenario-fisico-do-stf/",
+      "data": "2026-12-22T00:41+00:00"
     },
     {
       "veiculo": "Agência Brasil",
-      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-      "data": "2026-12-21T17:46+00:00"
+      "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+      "data": "2026-12-22T00:41+00:00"
     },
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "O que o adiamento da reforma tributária revelou",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/o-que-o-adiamento-da-reforma-tributaria-revelou.shtml",
-      "data": "2026-12-21T17:29+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Adiamento da reforma tributária para março foi uma boa decisão? Advogada avalia",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/",
+      "data": "2026-12-22T00:34+00:00"
+    },
+    {
+      "veiculo": "g1",
+      "titulo": "Dino leva julgamento sobre reforma tributária ao plenário físico; adiamento de Toffoli para março de 2027 segue valendo",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/21/stf-julgamento-adiamento-reforma-administrativa-marco-de-2027.ghtml",
+      "data": "2026-12-22T00:15+00:00"
     }
   ],
-  "atualizado": "2026-12-21T19:15+00:00"
+  "atualizado": "2026-12-22T01:38+00:00"
 };
