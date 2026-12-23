@@ -1,28 +1,28 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "reforma-tributaria",
+  "tema": "aborto",
   "veiculos": 3,
-  "noticias": 5,
+  "noticias": 3,
   "manchetes": [
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Créditos de IPI na transição da reforma tributária: um problema sem solução",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/creditos-de-ipi-na-transicao-da-reforma-tributaria-um-problema-sem-solucao.shtml",
-      "data": "2026-12-23T07:00+00:00"
+      "veiculo": "CNN Brasil",
+      "titulo": "Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual",
+      "url": "https://www.cnnbrasil.com.br/politica/congresso-promulga-noma-que-dificulta-aborto-legal-em-criancas-vitimas-de-violencia-sexual/",
+      "data": "2026-12-23T17:53+00:00"
     },
     {
       "veiculo": "g1",
-      "titulo": "Dólar fecha em leve queda, a R$ 5,655, com reforma tributária no radar; Ibovespa recua 0,98%",
-      "url": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
-      "data": "2026-12-22T15:00+00:00"
+      "titulo": "Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/23/congresso-promulga-norma-que-dificulta-aborto-legal-em-criancas-vitima-de-violencia-sexual.ghtml",
+      "data": "2026-12-23T14:12+00:00"
     },
     {
-      "veiculo": "Estadão",
-      "titulo": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
-      "url": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
-      "data": "2026-12-21T22:05+00:00"
+      "veiculo": "Agência Senado",
+      "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+      "data": "2026-12-23T13:39+00:00"
     }
   ],
-  "atualizado": "2026-12-23T17:59+00:00"
+  "atualizado": "2026-12-23T23:17+00:00"
 };
