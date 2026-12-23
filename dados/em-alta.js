@@ -3,7 +3,7 @@
 window.EM_ALTA_AUTO = {
   "tema": "reforma-tributaria",
   "veiculos": 3,
-  "noticias": 10,
+  "noticias": 5,
   "manchetes": [
     {
       "veiculo": "Folha de S.Paulo",
@@ -24,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-21T22:05+00:00"
     }
   ],
-  "atualizado": "2026-12-23T10:30+00:00"
+  "atualizado": "2026-12-23T17:59+00:00"
 };
