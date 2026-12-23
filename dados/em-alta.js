@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "bets",
-  "veiculos": 3,
+  "veiculos": 4,
   "noticias": 5,
   "manchetes": [
+    {
+      "veiculo": "Metrópoles",
+      "titulo": "Domingos Sávio defende aprovação de MP de Lula que proibiu as bets",
+      "url": "https://www.metropoles.com/minas-gerais/domingos-savio-defende-aprovacao-de-mp-de-lula-que-proibiu-as-bets",
+      "data": "2026-12-22T23:27+00:00"
+    },
     {
       "veiculo": "Agência Senado",
       "titulo": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
@@ -24,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-22T13:45+00:00"
     }
   ],
-  "atualizado": "2026-12-22T22:12+00:00"
+  "atualizado": "2026-12-23T02:38+00:00"
 };
