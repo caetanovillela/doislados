@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "escala-6x1",
-  "veiculos": 3,
-  "noticias": 3,
+  "veiculos": 4,
+  "noticias": 4,
   "manchetes": [
+    {
+      "veiculo": "Estadão",
+      "titulo": "Lula celebra fim das bets e da escala 6x1 e promete comida mais barata em pronunciamento de Natal",
+      "url": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
+      "data": "2026-12-24T23:19+00:00"
+    },
     {
       "veiculo": "CNN Brasil",
       "titulo": "Eleições e fim da escala 6×1 pesaram para adiar reforma tributária, avalia Appy",
@@ -24,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-23T13:06+00:00"
     }
   ],
-  "atualizado": "2026-12-24T18:58+00:00"
+  "atualizado": "2026-12-24T23:37+00:00"
 };
