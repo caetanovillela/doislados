@@ -2,14 +2,20 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "aborto",
-  "veiculos": 3,
-  "noticias": 3,
+  "veiculos": 4,
+  "noticias": 4,
   "manchetes": [
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "Congresso promulga norma que dificulta aborto legal em crianças vítimas de violência sexual",
-      "url": "https://www.cnnbrasil.com.br/politica/congresso-promulga-noma-que-dificulta-aborto-legal-em-criancas-vitimas-de-violencia-sexual/",
-      "data": "2026-12-23T17:53+00:00"
+      "veiculo": "Agência Brasil",
+      "titulo": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+      "data": "2026-12-24T00:38+00:00"
+    },
+    {
+      "veiculo": "Poder360",
+      "titulo": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
+      "url": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
+      "data": "2026-12-23T23:54+00:00"
     },
     {
       "veiculo": "g1",
@@ -24,5 +30,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-23T13:39+00:00"
     }
   ],
-  "atualizado": "2026-12-23T23:17+00:00"
+  "atualizado": "2026-12-24T03:30+00:00"
 };
