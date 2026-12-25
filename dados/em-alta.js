@@ -1,34 +1,28 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "escala-6x1",
-  "veiculos": 5,
-  "noticias": 5,
+  "tema": "bolsa-familia",
+  "veiculos": 3,
+  "noticias": 4,
   "manchetes": [
     {
-      "veiculo": "Agência Brasil",
-      "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-      "data": "2026-12-25T00:25+00:00"
-    },
-    {
-      "veiculo": "Estadão",
-      "titulo": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
-      "url": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
-      "data": "2026-12-24T23:19+00:00"
-    },
-    {
-      "veiculo": "CNN Brasil",
-      "titulo": "Eleições e fim da escala 6×1 pesaram para adiar reforma tributária, avalia Appy",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/",
-      "data": "2026-12-24T18:15+00:00"
-    },
-    {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Shopping centers montam quebra-cabeça para organizar equipes no primeiro Natal sem escala 6x1",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/shopping-centers-montam-quebra-cabeca-para-organizar-equipes-no-primeiro-natal-sem-escala-6x1.shtml",
-      "data": "2026-12-23T17:48+00:00"
+      "titulo": "Governo divulga calendário de pagamento do Bolsa Família em 2027; veja datas",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-divulga-calendario-de-pagamento-do-bolsa-familia-em-2027-veja-datas.shtml",
+      "data": "2026-12-25T11:26+00:00"
+    },
+    {
+      "veiculo": "g1",
+      "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+      "data": "2026-12-25T06:00+00:00"
+    },
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "data": "2026-12-24T20:38+00:00"
     }
   ],
-  "atualizado": "2026-12-25T06:32+00:00"
+  "atualizado": "2026-12-25T14:55+00:00"
 };
