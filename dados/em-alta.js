@@ -2,15 +2,9 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "bets",
-  "veiculos": 4,
-  "noticias": 5,
+  "veiculos": 3,
+  "noticias": 3,
   "manchetes": [
-    {
-      "veiculo": "Metrópoles",
-      "titulo": "Inglaterra proíbe patrocínio de bets não licenciadas a partir de 2027",
-      "url": "https://www.metropoles.com/esportes/inglaterra-proibe-patrocinio-de-bets-nao-licenciadas-a-partir-de-2027",
-      "data": "2026-12-26T19:25+00:00"
-    },
     {
       "veiculo": "CNN Brasil",
       "titulo": "Bets não regulamentadas serão proibidas de patrocinar equipes da Premier League",
@@ -30,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-25T15:00+00:00"
     }
   ],
-  "atualizado": "2026-12-26T20:13+00:00"
+  "atualizado": "2026-12-26T23:47+00:00"
 };
