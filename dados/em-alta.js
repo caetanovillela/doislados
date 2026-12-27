@@ -2,5 +2,5 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": null,
-  "atualizado": "2026-12-27T18:58+00:00"
+  "atualizado": "2026-12-27T22:59+00:00"
 };
