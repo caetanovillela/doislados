@@ -1,22 +1,28 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "reforma-tributaria",
-  "veiculos": 2,
-  "noticias": 3,
+  "tema": "ajuste-fiscal",
+  "veiculos": 3,
+  "noticias": 4,
   "manchetes": [
     {
       "veiculo": "CNN Brasil",
-      "titulo": "Entenda ponto a ponto do novo calendário da reforma tributária para 2027",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/",
-      "data": "2026-12-28T07:05+00:00"
+      "titulo": "Tesouro piora projeções: Dívida pública brasileira pico de 92,1% do PIB e passará a cair apenas em 2031",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-piora-projecoes-divida-publica-brasileira-pico-de-92-1-do-pib-e-passara-a-cair-apenas-em-2031/",
+      "data": "2026-12-28T22:14+00:00"
     },
     {
       "veiculo": "Folha de S.Paulo",
-      "titulo": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
-      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml",
-      "data": "2026-12-27T09:00+00:00"
+      "titulo": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-subira-em-todo-lula-4-e-atingira-921-do-pib-em-2031-mesmo-com-medidas-preve-tesouro.shtml",
+      "data": "2026-12-28T20:09+00:00"
+    },
+    {
+      "veiculo": "Estadão",
+      "titulo": "Tesouro piora projeção e aponta pico da dívida pública em 2031, chegando a 92,1% do PIB",
+      "url": "https://www.estadao.com.br/economia/tesouro-piora-projecao-e-aponta-pico-da-divida-publica-em-2031-chegando-a-921-do-pib/",
+      "data": "2026-12-28T19:57+00:00"
     }
   ],
-  "atualizado": "2026-12-28T11:56+00:00"
+  "atualizado": "2026-12-28T22:45+00:00"
 };
