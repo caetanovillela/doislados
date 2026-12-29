@@ -7,8 +7,8 @@ window.EM_ALTA_AUTO = {
   "manchetes": [
     {
       "veiculo": "CNN Brasil",
-      "titulo": "Tesouro piora projeções: Dívida pública brasileira pico de 92,1% do PIB e passará a cair apenas em 2031",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-piora-projecoes-divida-publica-brasileira-pico-de-92-1-do-pib-e-passara-a-cair-apenas-em-2031/",
+      "titulo": "Tesouro piora projeções: Dívida pública deve atingir pico de 92,1% do PIB e passará a cair após 2031",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/tesouro-piora-projecoes-divida-publica-deve-atingir-pico-de-921-do-pib-e-passara-a-cair-apos-2031/",
       "data": "2026-12-28T22:14+00:00"
     },
     {
@@ -24,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-28T19:57+00:00"
     }
   ],
-  "atualizado": "2026-12-28T22:45+00:00"
+  "atualizado": "2026-12-29T04:44+00:00"
 };
