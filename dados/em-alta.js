@@ -2,8 +2,8 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
-  "veiculos": 4,
-  "noticias": 6,
+  "veiculos": 3,
+  "noticias": 5,
   "manchetes": [
     {
       "veiculo": "Folha de S.Paulo",
@@ -18,17 +18,11 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-30T17:58+00:00"
     },
     {
-      "veiculo": "CNN Brasil",
-      "titulo": "Dívida pública federal cresce 1,82% em novembro e atinge R$ 9,67 trilhões, diz Tesouro",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-publica-federal-cresce-182-em-novembro-e-atinge-r-967-trilhoes-diz-tesouro/",
-      "data": "2026-12-30T17:50+00:00"
-    },
-    {
       "veiculo": "Agência Câmara",
       "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
       "url": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
       "data": "2026-12-30T16:52+00:00"
     }
   ],
-  "atualizado": "2026-12-30T23:48+00:00"
+  "atualizado": "2026-12-31T06:55+00:00"
 };
