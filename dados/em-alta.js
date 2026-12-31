@@ -3,7 +3,7 @@
 window.EM_ALTA_AUTO = {
   "tema": "ajuste-fiscal",
   "veiculos": 3,
-  "noticias": 5,
+  "noticias": 4,
   "manchetes": [
     {
       "veiculo": "Folha de S.Paulo",
@@ -24,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-30T16:52+00:00"
     }
   ],
-  "atualizado": "2026-12-31T15:29+00:00"
+  "atualizado": "2026-12-31T21:58+00:00"
 };
