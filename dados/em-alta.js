@@ -2,9 +2,15 @@
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
   "tema": "bolsa-familia",
-  "veiculos": 2,
-  "noticias": 2,
+  "veiculos": 3,
+  "noticias": 3,
   "manchetes": [
+    {
+      "veiculo": "CNN Brasil",
+      "titulo": "Bolsa Família 2027: Veja calendário completo de pagamentos e datas para janeiro",
+      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/bolsa-familia-2027-veja-calendario-completo-de-pagamentos-e-datas-para-janeiro/",
+      "data": "2027-01-01T12:41+00:00"
+    },
     {
       "veiculo": "g1",
       "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
@@ -18,5 +24,5 @@ window.EM_ALTA_AUTO = {
       "data": "2026-12-31T15:00+00:00"
     }
   ],
-  "atualizado": "2027-01-01T11:29+00:00"
+  "atualizado": "2027-01-01T20:08+00:00"
 };
