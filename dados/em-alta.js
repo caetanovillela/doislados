@@ -1,22 +1,22 @@
 /* Gerado por ferramentas/em_alta.py a partir dos feeds da imprensa. Não edite à mão:
    para fixar um destaque escrito à mão, use EM_ALTA em dados/temas.js com "fixar": true. */
 window.EM_ALTA_AUTO = {
-  "tema": "ajuste-fiscal",
+  "tema": "bolsa-familia",
   "veiculos": 2,
-  "noticias": 3,
+  "noticias": 2,
   "manchetes": [
     {
-      "veiculo": "Folha de S.Paulo",
-      "titulo": "Fachin recorre a mecanismo da PEC do ajuste fiscal e suspende R$ 1,2 bi em precatórios",
-      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fachin-recorre-a-mecanismo-da-pec-do-ajuste-fiscal-e-suspende-r-12-bi-em-precatorios.shtml",
-      "data": "2026-12-30T23:21+00:00"
+      "veiculo": "g1",
+      "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+      "data": "2027-01-01T06:00+00:00"
     },
     {
-      "veiculo": "Agência Câmara",
-      "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
-      "url": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
-      "data": "2026-12-30T16:52+00:00"
+      "veiculo": "Estadão",
+      "titulo": "Mapa das apostas em bets esportivas revela jogo em localidades indígenas e em áreas do Bolsa Família",
+      "url": "https://www.estadao.com.br/economia/mapa-das-apostas-em-bets-esportivas-revela-jogo-em-localidades-indigenas-e-em-areas-do-bolsa-familia/",
+      "data": "2026-12-31T15:00+00:00"
     }
   ],
-  "atualizado": "2027-01-01T02:55+00:00"
+  "atualizado": "2027-01-01T11:29+00:00"
 };
